@@ -5,7 +5,7 @@ A high-throughput, explainable fraud classification engine optimized for asymmet
 Unchecked fraud spikes—such as credential stuffing or carding attacks—can devastate a merchant's operating margins and trigger network-level penalties from issuing banks. FraudSentinel mitigates this financial exposure by detecting anomalous transactional velocity in real-time. Crucially, it balances risk mitigation with conversion rates, preventing overzealous automated blocks that drive away legitimate buyers.
 
 ## Dataset Acknowledgement
-Real-world Razorpay transaction data is proprietary and inaccessible for this buildathon. This project utilizes the **IEEE-CIS Fraud Detection dataset** as a rigorous proxy. Despite being a public dataset, it effectively models real-world payment gateway challenges due to its severe class imbalance (3.5% fraud rate) and a rich mix of highly interpretable identity and transactional features.
+This project utilizes the **IEEE-CIS Fraud Detection dataset** as a rigorous proxy. Despite being a public dataset, it effectively models real-world payment gateway challenges due to its severe class imbalance (3.5% fraud rate) and a rich mix of highly interpretable identity and transactional features.
 
 ## Architecture Overview
 ![Architecture Diagram](assets/architectural_diagram.png)
